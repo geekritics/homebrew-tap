@@ -1,6 +1,6 @@
 cask "potar" do
-  version "2.1.0"
-  sha256 "70c4f64ef67e523164a9fbdeaf37c0020017432f3a869b0a0b9712657acbaaad"
+  version "2.2.0"
+  sha256 "3795460564ddd2abba54698d130fd13368b7b07f835b30b122971ebc3d2541b2"
 
   url "https://potar.app/releases/Potar-#{version}.dmg?source=brew"
   name "Potar"
